@@ -8,7 +8,7 @@ DevTrack is a lightweight Django backend API for tracking engineering bugs, prio
 
 1. **Clone the repository**
    ```bash
-   git clone <your-repo-url>
+   git clone https://github.com/SRINATH-GITHU/-DevTrack.git
    cd devtrack
    ```
 
